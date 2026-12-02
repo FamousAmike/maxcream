@@ -94,13 +94,21 @@ footer{background:#0c1612;color:#9fb0a7;font-size:14px}
 footer .wrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
 footer a{color:#dfe7e2}
 .demo{font-size:13px;color:#f6b23c}
+.btn.menu{background:#f6b23c;color:#14231d}.btn.menu:hover{background:#ffc75a}
+.navbtns{display:flex;gap:8px}
+.menucta{margin-top:22px;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;padding:24px 26px;border-radius:20px;background:#f6b23c;color:#14231d;text-decoration:none}
+.menucta b{display:block;font:700 clamp(22px,2.6vw,30px) "Playfair Display",serif;margin-bottom:4px}
+.menucta .btn.menu{background:#14231d;color:#fff}
+.menucta:hover .btn.menu{background:#000}
+.mbar{display:none}
+@media(max-width:600px){.mbar{display:grid;grid-template-columns:1fr 1fr;gap:8px;position:fixed;left:0;right:0;bottom:0;z-index:9;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(15,26,22,.94);backdrop-filter:blur(6px)}body{padding-bottom:72px}nav .navbtns{display:none}}
 </style>
 </head>
 <body>
 <nav><div class="wrap">
   <a class="logo" href="#top">Max Cream</a>
   <div class="links"><a href="#when">Поводы</a><a href="#menu">Кухни</a><a href="#promo">Акции</a><a href="#how">Как забронировать</a></div>
-  <a class="btn" href="#book">Забронировать стол</a>
+  <div class="navbtns"><a class="btn menu" href="https://guest-menu.loyaltering.online/d41e9cf9-ccdf-4632-92ef-f9d6c547ce21/account" target="_blank" rel="noopener">Меню</a><a class="btn" href="#book">Забронировать</a></div>
 </div></nav>
 
 <header class="hero band" id="top"><div class="wrap">
@@ -108,7 +116,7 @@ footer a{color:#dfe7e2}
     <span class="tag">Талдыкорган, Назарбаева, 88</span>
     <h1>Забронируйте стол — мы подготовим вечер к вашему приходу</h1>
     <p class="lead">Пицца из помпейской печи, европейская и японская кухня, авторский бар — в одном зале. Оставьте заявку за минуту, администратор подтвердит бронь в WhatsApp.</p>
-    <div class="row"><a class="btn" href="#book">Забронировать стол</a><a class="btn ghost" href="#menu">Что у нас есть</a></div>
+    <div class="row"><a class="btn" href="#book">Забронировать стол</a><a class="btn menu" href="https://guest-menu.loyaltering.online/d41e9cf9-ccdf-4632-92ef-f9d6c547ce21/account" target="_blank" rel="noopener">Смотреть меню</a></div>
     <div class="facts"><span><b>4 кухни</b>пицца, Европа, Япония, бар</span><span><b>1 минута</b>на заявку</span><span><b>1+1</b>по вторникам и четвергам</span></div>
   </div>
   <div class="scene">
@@ -136,6 +144,10 @@ footer a{color:#dfe7e2}
     <div class="card"><h3>Японская кухня</h3><p>Роллы, суши и горячие блюда японской кухни.</p><div class="chef">Шеф Олег</div></div>
     <div class="card"><h3>Бар</h3><p>Коктейли и напитки к любому блюду.</p><div class="chef">Шеф бара Антон</div></div>
   </div>
+  <a class="menucta" href="https://guest-menu.loyaltering.online/d41e9cf9-ccdf-4632-92ef-f9d6c547ce21/account" target="_blank" rel="noopener">
+    <span><b>Полное меню Max Cream</b>Все блюда, цены и фото — пицца, Европа, Япония и бар</span>
+    <span class="btn menu">Открыть меню →</span>
+  </a>
 </div></section>
 
 <section class="band" id="promo"><div class="wrap">
@@ -163,6 +175,7 @@ footer a{color:#dfe7e2}
     <p class="lead">Заполните форму — мы соберём заявку и откроем её в WhatsApp ресторана. Если удобнее, позвоните или напишите напрямую.</p>
     <div class="contacts">
       <span>WhatsApp: <a id="waText" href="#">—</a></span>
+      <span>Меню: <a href="https://guest-menu.loyaltering.online/d41e9cf9-ccdf-4632-92ef-f9d6c547ce21/account" target="_blank" rel="noopener">открыть меню ресторана</a></span>
       <span>Instagram: <a href="https://instagram.com/maxcream__restaurant">@maxcream__restaurant</a></span>
       <span>Адрес: Талдыкорган, ул. Назарбаева, 88</span>
     </div>
@@ -187,8 +200,9 @@ footer a{color:#dfe7e2}
 
 <footer class="band" style="padding-block:28px"><div class="wrap">
   <span><b style="color:#fff;font-family:'Playfair Display',serif">Max Cream</b> · Талдыкорган, ул. Назарбаева, 88</span>
-  <a href="https://instagram.com/maxcream__restaurant">Instagram</a>
+  <span style="display:flex;gap:18px"><a href="https://guest-menu.loyaltering.online/d41e9cf9-ccdf-4632-92ef-f9d6c547ce21/account" target="_blank" rel="noopener">Меню</a><a href="https://instagram.com/maxcream__restaurant">Instagram</a></span>
 </div></footer>
+<div class="mbar"><a class="btn menu" href="https://guest-menu.loyaltering.online/d41e9cf9-ccdf-4632-92ef-f9d6c547ce21/account" target="_blank" rel="noopener">Меню</a><a class="btn" href="#book">Забронировать</a></div>
 
 <script>
 {
